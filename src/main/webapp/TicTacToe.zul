@@ -1,0 +1,40 @@
+<?page title="TicTacToe" contentType="text/html;charset=UTF-8"?>
+<zk>
+	<box width="100vw" height="100vh" align="center" pack="center">
+		<window id="game" title="Tic Tac Toe" border="normal"
+			visible="true" width="300px" apply="com.iispl.tictactoe.controller.TicTacToeComposer">
+
+			<vbox id="otpScreen" width="100%">
+				<intbox placeholder="Create Passcode" id="passcode"
+					width="100%" />
+				<separator height="5px" />
+				<button label="Enter Room" style="margin-left:55px;"
+					id="createRoom" />
+			</vbox>
+
+			<vbox align="center" pack="center" height="100%"
+				width="100%" id="gameScreen" visible="false">
+				<grid>
+					<rows>
+						<row>
+							<button id="b00" width="60px" height="60px" />
+							<button id="b01" width="60px" height="60px" />
+							<button id="b02" width="60px" height="60px" />
+						</row>
+						<row>
+							<button id="b10" width="60px" height="60px" />
+							<button id="b11" width="60px" height="60px" />
+							<button id="b12" width="60px" height="60px" />
+						</row>
+						<row>
+							<button id="b20" width="60px" height="60px" />
+							<button id="b21" width="60px" height="60px" />
+							<button id="b22" width="60px" height="60px" />
+						</row>
+					</rows>
+				</grid>
+				<button label="RESET" id="reset" />
+			</vbox>
+		</window>
+	</box>
+</zk>
